@@ -20,7 +20,7 @@
               <artifactId>exec-maven-plugin</artifactId>
               <version>3.6.4</version>
                 <configuration>
-                    <mainClass>com.chivickshazard.javaexercises.Main</mainClass>
+                    <mainClass>com.chivickshazard.javaexercises.Chapter1.Ex13</mainClass>
                 </configuration>
             </plugin>
             
